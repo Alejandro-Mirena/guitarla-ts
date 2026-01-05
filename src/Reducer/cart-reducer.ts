@@ -22,8 +22,8 @@ export const initialState: CartState = {
     data: db,
     cart: initialCart()
 }
-const MIN_ITEMS = 1
 const MAX_ITEMS = 5
+const MIN_ITEMS = 1
 
 export const carReducer = (
     state: CartState = initialState,
